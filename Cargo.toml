@@ -1,0 +1,15 @@
+[package]
+name = "embedded-fourier-fixed"
+version = "0.1.0"
+edition = "2024"
+authors = ["Jorge Andre Castro"]
+description = "FFT, IFFT, windows, Goertzel and spectrum tools in Q16.16 fixed-point for no_std embedded, no FPU needed"
+documentation = "https://docs.rs/embedded-fourier-fixed"
+repository = "https://github.com/jorgeandrecastro/embedded-fourier-fixed"
+readme = "README.md"
+license = "MIT OR Apache-2.0"
+keywords = ["fft", "fourier", "fixed-point", "no_std", "dsp"]
+categories = ["embedded", "no-std", "mathematics", "algorithms"]
+
+[dependencies]
+embedded-trig-fixed = "0.2"
